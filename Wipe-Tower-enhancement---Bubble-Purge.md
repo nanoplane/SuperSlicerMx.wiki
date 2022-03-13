@@ -12,6 +12,7 @@ When a tool mix ratio is set up for gradient or layer fill, bubble purge determi
 **Implementation thoughts**
 
 Wipe Tower is created in Print::_make_wipe_tower
+One option is to integrate Bubble purge into the normal Wipe Tower. The other option is to build a separate tower for Bubble Purge (attached to the beginning of the main tower)..
 This requires some significant changes to support the bubble purge:
 - want to insert the bubble purge (or an empty frame) at the beginning of each layer.
 - maybe treat the bubble purge as an extra (virtual) tool?? that takes over the first tool in the layer for the bubble purge and then restores the original mix ratio and continues??  
